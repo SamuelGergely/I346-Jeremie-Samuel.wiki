@@ -1,4 +1,3 @@
 |Samuel  |
-|--------|
 |Leticia |
 |Amael   |
