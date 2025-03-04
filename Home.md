@@ -6,7 +6,5 @@
 
 |Describe-vpcs|
 |:-----------:|
-|
 ![image](https://github.com/user-attachments/assets/23151b15-88c7-40f5-a001-25c0498bc3a1)
-|
 
